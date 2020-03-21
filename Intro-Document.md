@@ -47,7 +47,7 @@ Overall Team Responsibilities
 Specific Team Objectives:
 
 ## Motor Team
-Tasked with motor selection, gearbox design,. 
+Tasked with motor selection, gearbox design.
 
 Specific Projects:
 * Motor Selection
