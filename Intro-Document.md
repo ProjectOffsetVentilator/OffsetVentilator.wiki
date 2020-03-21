@@ -68,7 +68,7 @@ Specific Projects:
 * Design alarm system (e.g., speakers, LEDs).
 
 ## Mechanical Design team
-    Tasked with creating the overall body of the unit.
+Tasked with creating the overall body of the unit.
 
 Specific Projects:
 * Design primary body to be printable and laser cuttable. Emphasis on speed of manufacture (minimal material, flat bed printed).
